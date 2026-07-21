@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="id"><head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260717-05-8209e4e"}');</script><script src="/_sdk/f432b76fb310b513.telemetry_sdk.js" integrity="sha512-9FJQ55EKmmqhyyik8BhrMVfm0+iYYfb8uOlRsjtkxJMEI97qOVEI4PnHohDjQAtvAep0IOEpdQ64eki0sz62ug=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PORTAL KEHADIRAN GURU</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/e3937a0574eb2d69.data_sdk.js" integrity="sha512-xbp/ACqEQy1aDxYMtXTrR3y5MUbzxuggRR/9sD48Gl4VhLMMCiAHsxMaFV6DTdeBpR6ymF+t2zhPKYkWM3+Jfw=="></script>
+  <script src="/_sdk/b7bbbe551ba4f8f5.editing_sdk.js" integrity="sha512-h06pMz6KcVo4Wjvoggb4sS5DZpb55bTriAzBmA0YwbkBA3z2ZXl8CBEbCWT+/fAsm0SwDejJ7jJHOZsLZKqPoQ=="></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="/_sdk/9432170dbd2ae0df.resizing_sdk.js" type="text/javascript" integrity="sha512-FeT+58sb1f9ejWPWFjCbJvTT+SDwGV+ngrHUnlO7TWEOoqwOLj6p256kO3vOL7DIWl1cIgrobiof8v2bOigwPg=="></script>
+ </head>
+ <body data-template-id="__page-root" style="background: linear-gradient(135deg, rgb(237, 247, 245), rgb(248, 243, 233));">
+  <div class="app-shell w-full">
+   <div class="dot-grid" aria-hidden="true"></div>
+   <main class="w-full px-4 py-8 sm:px-6 lg:px-8">
+    <section id="login-screen" class="screen-enter mx-auto flex min-h-[calc(100*min(var(--vh,1vh),1vh)-4rem)] w-full max-w-5xl items-center" aria-labelledby="login-title">
+     <div data-template-id="login-card" class="canva-card glass-card grid w-full overflow-hidden rounded-[30px] lg:grid-cols-[.82fr_1.18fr]" style="background: rgba(255, 255, 255, 0.86);">
+      <div class="login-accent flex min-h-64 flex-col justify-between p-7 text-white sm:p-10">
+       <div>
+        <div data-template-id="school-mark" class="canva-tag mb-8 flex h-14 w-14 items-center justify-center rounded-2xl" style="background: rgb(223, 241, 239); color: rgb(31, 120, 132);"><i data-lucide="graduation-cap"></i>
+        </div>
+        <p data-template-id="login-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(201, 241, 237); font-weight: 700; font-style: normal; font-size: 12px; letter-spacing: 0.18rem;">PORTAL KEHADIRAN GURU</p>
+        <h1 id="login-title" data-template-id="login-title" class="canva-text display-font mt-3 leading-tight" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 42px; line-height: 1.08;">PORTAL KEHADIRAN GURU</h1>
+        <p data-template-id="login-description" class="canva-text mt-4 max-w-md leading-relaxed" style="color: rgb(228, 244, 243); font-weight: 400; font-style: normal; font-size: 17px; line-height: 1.6;">Catat absensi, materi, karya siswa, serta jumlah siswa TKA, TKB, dan Kelas 1–12 secara individual.</p>
+       </div>
+       <div class="mt-10 flex items-center gap-3 border-t border-white/20 pt-5"><i data-lucide="shield-check" class="h-5 w-5"></i>
+        <p data-template-id="login-security" class="canva-text" style="color: rgb(228, 244, 243); font-weight: 400; font-style: normal; font-size: 13px;">Akses sederhana, aman, dan tanpa kata sandi.</p>
+       </div>
+      </div>
+      <div class="p-7 sm:p-10">
+       <nav aria-label="Pilihan portal" class="mb-6 flex gap-2 border-b border-slate-100">
+        <button id="tab-guru" data-template-id="tab-guru" type="button" class="canva-tabs flex-1 border-b-2 border-teal-700 pb-3 text-center font-bold text-teal-800" style="color: rgb(23, 106, 118); font-weight: 700; font-style: normal; font-size: 16px;">Portal Guru</button> <button id="tab-admin" data-template-id="tab-admin" type="button" class="canva-tabs flex-1 border-b-2 border-transparent pb-3 text-center font-medium text-slate-500" style="color: rgb(102, 123, 142); font-weight: 600; font-style: normal; font-size: 16px;">Portal Admin</button>
+       </nav>
+       <div id="guru-login">
+        <header>
+         <span data-template-id="guru-login-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 12px; letter-spacing: 0.18rem;">PORTAL GURU</span>
+         <h2 data-template-id="guru-login-title" class="canva-text display-font mt-3 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 32px;">MASUK KE DASHBOARD GURU</h2>
+         <p data-template-id="guru-login-description" class="canva-text mt-3" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 15px;">Gunakan Kode Enrol aktif yang terdaftar atas nama Anda.</p>
+        </header>
+        <form id="guru-login-form" class="mt-6" novalidate="">
+         <label data-template-id="guru-code-label" class="canva-text mb-2 block font-semibold" for="guru-code" style="color: rgb(35, 63, 84); font-weight: 700; font-style: normal; font-size: 16px;">Kode Enrol</label>
+         <div class="relative"><i data-lucide="key-round" class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-teal-700"></i><input id="guru-code" data-template-id="guru-code-input" class="canva-input field pl-12 uppercase tracking-[.12em]" autocomplete="off" placeholder="Contoh: GURU-SITI" style="color: rgb(21, 50, 74); font-weight: 600; font-style: normal; font-size: 16px;">
+         </div>
+         <p data-template-id="guru-code-help" class="canva-text mt-2" style="color: rgb(119, 138, 153); font-weight: 400; font-style: normal; font-size: 13px;">Kode tidak membedakan huruf besar dan kecil.</p>
+         <div id="guru-login-error" class="mt-3 hidden rounded-xl bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700" role="alert"><span data-template-id="guru-code-error-text" class="canva-text" style="color: rgb(180, 35, 61); font-weight: 400; font-style: normal; font-size: 13px;">Kode Enrol tidak ditemukan atau sedang nonaktif.</span>
+         </div><button data-template-id="guru-login-button" type="submit" class="canva-button primary-btn mt-6 flex min-h-14 w-full items-center justify-center gap-2 rounded-2xl px-5 font-bold shadow-lg" style="background: rgb(35, 126, 142); color: rgb(255, 255, 255);"><span data-template-id="guru-login-button-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Masuk</span><i data-lucide="arrow-right" class="h-5 w-5"></i></button>
+        </form>
+       </div>
+       <div id="admin-login" class="hidden">
+        <header>
+         <span data-template-id="admin-login-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 12px; letter-spacing: 0.18rem;">PORTAL ADMIN</span>
+         <h2 data-template-id="admin-login-title" class="canva-text display-font mt-3 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 32px;">MASUK KE DASHBOARD ADMIN</h2>
+         <p data-template-id="admin-login-description" class="canva-text mt-3" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 15px;">Admin menerima dan meninjau laporan tanpa menginput data siswa.</p>
+        </header>
+        <form id="admin-login-form" class="mt-6" novalidate="">
+         <label data-template-id="admin-code-label" class="canva-text mb-2 block font-semibold" for="admin-code" style="color: rgb(35, 63, 84); font-weight: 700; font-style: normal; font-size: 16px;">Kode Enrol Admin</label>
+         <div class="relative"><i data-lucide="shield-check" class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-amber-700"></i><input id="admin-code" data-template-id="admin-code-input" class="canva-input field pl-12 uppercase tracking-[.12em]" autocomplete="off" placeholder="Masukkan kode Admin" style="color: rgb(21, 50, 74); font-weight: 600; font-style: normal; font-size: 16px;">
+         </div>
+         <div id="admin-login-error" class="mt-3 hidden rounded-xl bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700" role="alert"><span data-template-id="admin-code-error-text" class="canva-text" style="color: rgb(180, 35, 61); font-weight: 400; font-style: normal; font-size: 13px;">Kode Admin tidak valid.</span>
+         </div><button data-template-id="admin-login-button" type="submit" class="canva-button primary-btn mt-6 flex min-h-14 w-full items-center justify-center gap-2 rounded-2xl px-5 font-bold shadow-lg" style="background: rgb(35, 126, 142); color: rgb(255, 255, 255);"><span data-template-id="admin-login-button-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Verifikasi &amp; Masuk</span><i data-lucide="arrow-right" class="h-5 w-5"></i></button>
+        </form>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="teacher-dashboard" class="hidden screen-enter mx-auto w-full max-w-6xl" aria-labelledby="teacher-title">
+     <header data-template-id="teacher-header" class="canva-header glass-card mb-5 rounded-[26px] px-5 py-5 sm:px-7" style="background: rgba(255, 255, 255, 0.84);">
+      <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+       <div class="flex min-w-0 items-center gap-4">
+        <div data-template-id="teacher-mark" class="canva-tag flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl" style="background: rgb(223, 241, 239); color: rgb(31, 120, 132);"><i data-lucide="school"></i>
+        </div>
+        <div class="min-w-0">
+         <p data-template-id="teacher-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(35, 126, 142); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.18rem;">DASHBOARD GURU</p>
+         <h1 id="teacher-title" class="display-font mt-1 truncate text-2xl font-bold sm:text-3xl"><span data-template-id="teacher-greeting" class="canva-text" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 16px;">Halo, </span><span id="teacher-name"></span></h1>
+         <p id="teacher-school" class="mt-1 text-xs font-semibold uppercase tracking-wider text-teal-700"></p>
+         <p id="today-date" class="mt-1 text-sm text-slate-600"></p>
+        </div>
+       </div><button id="teacher-logout" data-template-id="teacher-logout" type="button" class="canva-button secondary-btn inline-flex min-h-11 items-center justify-center gap-2 self-start rounded-xl border px-4 font-bold sm:self-auto" style="background: rgb(255, 255, 255); color: rgb(73, 97, 116);"><i data-lucide="log-out" class="h-4 w-4"></i><span data-template-id="teacher-logout-text" class="canva-text" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 16px;">Keluar</span></button>
+      </div>
+     </header>
+     <div class="grid gap-5 lg:grid-cols-[1.2fr_.8fr]">
+      <div class="space-y-5">
+       <article data-template-id="attendance-card" class="canva-card glass-card rounded-[28px] p-5 sm:p-7" style="background: rgba(255, 255, 255, 0.88);">
+        <div class="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
+         <div>
+          <p data-template-id="attendance-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">KEHADIRAN HARI INI</p>
+          <h2 data-template-id="attendance-title" class="canva-text display-font mt-2 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 30px;">CATAT WAKTU KEHADIRAN</h2>
+         </div>
+         <div data-template-id="attendance-status-pill" class="canva-tag inline-flex w-fit items-center gap-2 rounded-full px-4 py-2 font-bold" style="background: rgb(227, 243, 243); color: rgb(23, 106, 118);"><span class="h-2.5 w-2.5 rounded-full bg-current"></span><span id="attendance-status">Belum Check In</span>
+         </div>
+        </div>
+        <div class="mt-7 grid grid-cols-2 gap-3">
+         <div data-template-id="checkin-time-card" class="canva-card rounded-2xl p-4" style="background: rgb(243, 250, 248);"><i data-lucide="log-in" class="mb-4 h-6 w-6 text-teal-700"></i>
+          <p data-template-id="checkin-time-label" class="canva-text font-semibold" style="color: rgb(102, 123, 142); font-weight: 600; font-style: normal; font-size: 13px;">Waktu Masuk</p>
+          <p id="checkin-time" class="mt-1 text-2xl font-bold">—</p>
+         </div>
+         <div data-template-id="checkout-time-card" class="canva-card rounded-2xl p-4" style="background: rgb(255, 248, 237);"><i data-lucide="log-out" class="mb-4 h-6 w-6 text-amber-700"></i>
+          <p data-template-id="checkout-time-label" class="canva-text font-semibold" style="color: rgb(102, 123, 142); font-weight: 600; font-style: normal; font-size: 13px;">Waktu Pulang</p>
+          <p id="checkout-time" class="mt-1 text-2xl font-bold">—</p>
+         </div>
+        </div>
+        <div id="materi-field" class="mt-5"><label data-template-id="materi-label" class="canva-text mb-2 block font-semibold" for="materi-input" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Materi Pelajaran / Topik Hari Ini</label><input id="materi-input" data-template-id="materi-input" class="canva-input field" autocomplete="off" placeholder="Contoh: Matematika — Aljabar" style="color: rgb(21, 50, 74); font-weight: 400; font-style: normal; font-size: 16px;">
+        </div>
+        <div id="materi-display" class="mt-5 hidden rounded-2xl border border-teal-100 bg-teal-50/50 p-4">
+         <p data-template-id="materi-display-label" class="canva-text font-bold uppercase tracking-wider" style="color: rgb(23, 106, 118); font-weight: 700; font-style: normal; font-size: 12px;">MATERI HARI INI</p>
+         <p id="materi-text" class="mt-1.5 font-semibold"></p>
+        </div>
+        <div class="mt-5 grid gap-3 sm:grid-cols-2">
+         <button id="checkin-button" data-template-id="checkin-button" type="button" class="canva-button primary-btn flex min-h-14 items-center justify-center gap-2 rounded-2xl px-5 font-bold shadow-lg" style="background: rgb(35, 126, 142); color: rgb(255, 255, 255);"><i data-lucide="fingerprint" class="h-5 w-5"></i><span data-template-id="checkin-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Check In</span></button> <button id="checkout-button" data-template-id="checkout-button" type="button" class="canva-button secondary-btn flex min-h-14 items-center justify-center gap-2 rounded-2xl border px-5 font-bold" style="background: rgb(255, 255, 255); color: rgb(154, 102, 30);"><i data-lucide="door-open" class="h-5 w-5"></i><span data-template-id="checkout-text" class="canva-text" style="color: rgb(154, 102, 30); font-weight: 700; font-style: normal; font-size: 16px;">Check Out</span></button>
+        </div>
+        <div id="attendance-window" class="mt-4 rounded-xl border border-amber-100 bg-amber-50 p-3.5 text-center text-xs font-semibold text-amber-800"></div>
+       </article>
+       <section data-template-id="leave-card" class="canva-card glass-card rounded-[28px] p-5 sm:p-7" aria-labelledby="leave-title" style="background: rgba(255, 255, 255, 0.84);">
+        <h2 id="leave-title" data-template-id="leave-title" class="canva-text display-font font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 26px;">CATATAN KEHADIRAN</h2>
+        <p data-template-id="leave-description" class="canva-text mt-2" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Pilih salah satu jika kondisi kehadiran Anda berbeda.</p>
+        <div class="mt-5 grid grid-cols-3 gap-2">
+         <button data-note="Terlambat" data-template-id="late-button" type="button" class="canva-button note-btn min-h-12 rounded-2xl border px-2 font-bold" style="background: rgb(255, 255, 255); color: rgb(140, 99, 31);"><span data-template-id="late-text" class="canva-text" style="color: rgb(140, 99, 31); font-weight: 700; font-style: normal; font-size: 14px;">Terlambat</span></button> <button data-note="Izin" data-template-id="permit-button" type="button" class="canva-button note-btn min-h-12 rounded-2xl border px-2 font-bold" style="background: rgb(255, 255, 255); color: rgb(63, 99, 135);"><span data-template-id="permit-text" class="canva-text" style="color: rgb(63, 99, 135); font-weight: 700; font-style: normal; font-size: 14px;">Izin</span></button> <button data-note="Sakit" data-template-id="sick-button" type="button" class="canva-button note-btn min-h-12 rounded-2xl border px-2 font-bold" style="background: rgb(255, 255, 255); color: rgb(154, 83, 99);"><span data-template-id="sick-text" class="canva-text" style="color: rgb(154, 83, 99); font-weight: 700; font-style: normal; font-size: 14px;">Sakit</span></button>
+        </div>
+        <p data-template-id="leave-hint" class="canva-text mt-4" style="color: rgb(119, 138, 153); font-weight: 400; font-style: normal; font-size: 12px;">Izin dan Sakit wajib dilengkapi surat sebelum laporan disimpan.</p>
+        <div id="attachment-panel" data-template-id="attachment-panel" class="canva-panel mt-5 hidden rounded-2xl border border-sky-100 p-4" style="background: rgb(245, 250, 252);">
+         <h3 data-template-id="attachment-title" class="canva-text font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 19px;">Lampiran surat wajib</h3>
+         <p id="attachment-requirement" class="mt-1 text-sm text-slate-600"></p><label data-template-id="attachment-label" for="attachment-input" class="canva-input upload-zone mt-4" style="color: rgb(21, 50, 74);"><i data-lucide="upload-cloud" class="h-6 w-6 text-teal-700"></i><span><span data-template-id="attachment-upload-text" class="canva-text block font-bold" style="color: rgb(23, 106, 118); font-weight: 700; font-style: normal; font-size: 16px;">Pilih lampiran</span><span data-template-id="attachment-format-text" class="canva-text mt-1 block" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 12px;">PDF, DOC, DOCX, JPG, atau PNG • Maksimal 5 MB</span></span></label> <input id="attachment-input" type="file" class="sr-only" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+         <p id="attachment-name" class="mt-3 hidden rounded-xl bg-white px-3 py-3 text-sm font-bold text-teal-800"></p>
+         <p id="attachment-error" class="mt-3 hidden rounded-xl bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700" role="alert"></p>
+         <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          <button id="save-leave" data-template-id="save-leave" type="button" class="canva-button primary-btn min-h-12 rounded-xl px-4 font-bold" style="background: rgb(35, 126, 142); color: rgb(255, 255, 255);"><span data-template-id="save-leave-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Simpan Laporan</span></button> <button id="cancel-leave" data-template-id="cancel-leave" type="button" class="canva-button secondary-btn min-h-12 rounded-xl border px-4 font-bold" style="background: rgb(255, 255, 255); color: rgb(73, 97, 116);"><span data-template-id="cancel-leave-text" class="canva-text" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 16px;">Batal</span></button>
+         </div>
+        </div>
+       </section>
+       <section data-template-id="work-card" class="canva-card glass-card rounded-[28px] p-5 sm:p-7" aria-labelledby="work-title" style="background: rgba(255, 255, 255, 0.88);">
+        <div class="flex items-start gap-4">
+         <div data-template-id="work-icon" class="canva-tag flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl" style="background: rgb(223, 241, 239); color: rgb(31, 120, 132);"><i data-lucide="folder-up"></i>
+         </div>
+         <div>
+          <p data-template-id="work-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">ARSIP PEMBELAJARAN</p>
+          <h2 id="work-title" data-template-id="work-title" class="canva-text display-font mt-1 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 28px;">UPLOAD HASIL KARYA SISWA</h2>
+          <p data-template-id="work-description" class="canva-text mt-2" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Simpan hasil karya secara terpisah untuk setiap semester.</p>
+         </div>
+        </div>
+        <div class="mt-6 grid gap-4 md:grid-cols-2">
+         <article data-template-id="semester1-panel" class="canva-card rounded-2xl border border-slate-200 p-4" style="background: rgb(243, 250, 248);">
+          <div class="flex items-center justify-between gap-3">
+           <h3 data-template-id="semester1-title" class="canva-text font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 20px;">Semester 1</h3><span id="semester1-status" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-600">Belum upload</span>
+          </div><label data-template-id="semester1-upload" for="semester1-input" class="canva-input upload-zone mt-4" style="color: rgb(21, 50, 74);"><i data-lucide="archive" class="h-6 w-6 text-teal-700"></i><span><span data-template-id="semester1-upload-text" class="canva-text block font-bold" style="color: rgb(23, 106, 118); font-weight: 700; font-style: normal; font-size: 16px;">Pilih file Semester 1</span><span data-template-id="work-format" class="canva-text mt-1 block" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 12px;">ZIP, JPG, JPEG, atau PNG • Maksimal 10 MB</span></span></label> <input id="semester1-input" type="file" class="sr-only" accept=".zip,.jpg,.jpeg,.png">
+          <p id="semester1-name" class="mt-3 hidden rounded-xl bg-teal-50 px-3 py-3 text-sm font-bold"></p>
+          <p id="semester1-time" class="mt-3 text-xs text-slate-500"></p>
+          <div class="mt-4 grid gap-2 sm:grid-cols-2"><button id="semester1-save" data-template-id="semester1-save" type="button" class="canva-button primary-btn min-h-11 rounded-xl px-3 font-bold" style="background: rgb(35, 126, 142); color: rgb(255, 255, 255);"><span data-template-id="work-save-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Simpan Upload</span></button><button id="semester1-download" data-template-id="semester1-download" type="button" class="canva-button secondary-btn min-h-11 rounded-xl border px-3 font-bold" disabled="" style="background: rgb(255, 255, 255); color: rgb(63, 99, 135);"><span data-template-id="work-download-text" class="canva-text" style="color: rgb(63, 99, 135); font-weight: 700; font-style: normal; font-size: 16px;">Lihat / Unduh</span></button>
+          </div>
+         </article>
+         <article data-template-id="semester2-panel" class="canva-card rounded-2xl border border-slate-200 p-4" style="background: rgb(255, 248, 237);">
+          <div class="flex items-center justify-between gap-3">
+           <h3 data-template-id="semester2-title" class="canva-text font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 20px;">Semester 2</h3><span id="semester2-status" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-600">Belum upload</span>
+          </div><label data-template-id="semester2-upload" for="semester2-input" class="canva-input upload-zone mt-4" style="color: rgb(21, 50, 74);"><i data-lucide="images" class="h-6 w-6 text-teal-700"></i><span><span data-template-id="semester2-upload-text" class="canva-text block font-bold" style="color: rgb(23, 106, 118); font-weight: 700; font-style: normal; font-size: 16px;">Pilih file Semester 2</span><span data-template-id="work-format" class="canva-text mt-1 block" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 12px;">ZIP, JPG, JPEG, atau PNG • Maksimal 10 MB</span></span></label> <input id="semester2-input" type="file" class="sr-only" accept=".zip,.jpg,.jpeg,.png">
+          <p id="semester2-name" class="mt-3 hidden rounded-xl bg-teal-50 px-3 py-3 text-sm font-bold"></p>
+          <p id="semester2-time" class="mt-3 text-xs text-slate-500"></p>
+          <div class="mt-4 grid gap-2 sm:grid-cols-2"><button id="semester2-save" data-template-id="semester2-save" type="button" class="canva-button primary-btn min-h-11 rounded-xl px-3 font-bold" style="background: rgb(35, 126, 142); color: rgb(255, 255, 255);"><span data-template-id="work-save-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Simpan Upload</span></button><button id="semester2-download" data-template-id="semester2-download" type="button" class="canva-button secondary-btn min-h-11 rounded-xl border px-3 font-bold" disabled="" style="background: rgb(255, 255, 255); color: rgb(63, 99, 135);"><span data-template-id="work-download-text" class="canva-text" style="color: rgb(63, 99, 135); font-weight: 700; font-style: normal; font-size: 16px;">Lihat / Unduh</span></button>
+          </div>
+         </article>
+        </div>
+        <p data-template-id="work-storage-note" class="canva-text mt-4 rounded-xl bg-amber-50 px-4 py-3" style="color: rgb(122, 83, 16); font-weight: 400; font-style: normal; font-size: 12px;">Jika spreadsheet sudah terhubung (lihat Portal Admin), file asli tersimpan permanen di Google Drive dan bisa dilihat/diunduh Admin maupun Guru kapan saja. Tanpa koneksi spreadsheet, file hanya tersedia sementara pada sesi browser ini.</p>
+       </section>
+       <section data-template-id="student-report-card" class="canva-card glass-card rounded-[28px] p-5 sm:p-7" aria-labelledby="student-report-title" style="background: rgba(255, 255, 255, 0.88);">
+        <div class="flex items-start gap-4">
+         <div data-template-id="student-report-icon" class="canva-tag flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl" style="background: rgb(223, 241, 239); color: rgb(31, 120, 132);"><i data-lucide="users"></i>
+         </div>
+         <div>
+          <p data-template-id="student-report-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">LAPORAN JUMLAH SISWA</p>
+          <h2 id="student-report-title" data-template-id="student-report-title" class="canva-text display-font mt-1 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 28px;">LAPORAN SISWA PER KELAS</h2>
+          <p data-template-id="student-report-description" class="canva-text mt-2" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Isi jumlah siswa secara individual untuk TKA, TKB, dan setiap Kelas 1 sampai Kelas 12.</p>
+         </div>
+        </div>
+        <form id="student-report-form" class="mt-6 grid gap-4 rounded-2xl bg-slate-50/70 p-4 sm:grid-cols-2 lg:grid-cols-4" novalidate="">
+         <div><label data-template-id="student-tka-label" class="canva-text mb-1.5 block font-semibold" for="student-tka" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa TKA</label><input id="student-tka" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-tkb-label" class="canva-text mb-1.5 block font-semibold" for="student-tkb" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa TKB</label><input id="student-tkb" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas1-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas1" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 1</label><input id="student-kelas1" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas2-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas2" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 2</label><input id="student-kelas2" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas3-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas3" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 3</label><input id="student-kelas3" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas4-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas4" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 4</label><input id="student-kelas4" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas5-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas5" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 5</label><input id="student-kelas5" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas6-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas6" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 6</label><input id="student-kelas6" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas7-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas7" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 7</label><input id="student-kelas7" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas8-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas8" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 8</label><input id="student-kelas8" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas9-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas9" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 9</label><input id="student-kelas9" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas10-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas10" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 10</label><input id="student-kelas10" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas11-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas11" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 11</label><input id="student-kelas11" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div><label data-template-id="student-kelas12-label" class="canva-text mb-1.5 block font-semibold" for="student-kelas12" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Jumlah Siswa Kelas 12</label><input id="student-kelas12" type="number" min="0" step="1" class="field" value="0">
+         </div>
+         <div class="flex flex-wrap items-center justify-between gap-3 sm:col-span-2 lg:col-span-4">
+          <p data-template-id="student-total-live-label" class="canva-text font-semibold" style="color: rgb(102, 123, 142); font-weight: 600; font-style: normal; font-size: 16px;">Total Siswa Terlapor: <span id="student-total-live" class="font-bold text-teal-800">0</span></p><button data-template-id="student-submit" type="submit" class="canva-button primary-btn min-h-[48px] rounded-xl px-5 font-bold" style="background: rgb(35, 126, 142); color: rgb(255, 255, 255);"><span data-template-id="student-submit-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Kirim Laporan Siswa</span></button>
+         </div>
+         <div id="student-error" class="hidden rounded-xl bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700 sm:col-span-2 lg:col-span-4" role="alert"></div>
+        </form>
+        <div class="mt-7 border-t border-slate-200 pt-5">
+         <h3 data-template-id="student-history-title" class="canva-text font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 19px;">Riwayat Laporan Siswa</h3>
+         <div id="teacher-student-list" class="mt-3 space-y-3"></div>
+         <p id="teacher-student-empty" data-template-id="teacher-student-empty" class="canva-text mt-3 rounded-xl border border-dashed border-slate-300 px-4 py-5 text-center" style="color: rgb(122, 139, 153); font-weight: 400; font-style: normal; font-size: 13px;">Belum ada laporan jumlah siswa yang dikirim.</p>
+        </div>
+       </section>
+       <section data-template-id="complaint-card" class="canva-card glass-card rounded-[28px] p-5 sm:p-7" aria-labelledby="complaint-title" style="background: rgba(255, 255, 255, 0.88);">
+        <div class="flex items-start gap-4">
+         <div data-template-id="complaint-icon" class="canva-tag flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl" style="background: rgb(255, 240, 216); color: rgb(154, 102, 30);"><i data-lucide="message-square-warning"></i>
+         </div>
+         <div>
+          <p data-template-id="complaint-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">LAYANAN GURU</p>
+          <h2 id="complaint-title" data-template-id="complaint-title" class="canva-text display-font mt-1 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 28px;">Permintaan / Pengaduan</h2>
+          <p data-template-id="complaint-description" class="canva-text mt-2" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Sampaikan kebutuhan atau kendala kepada Admin sekolah dan pantau statusnya.</p>
+         </div>
+        </div>
+        <form id="complaint-form" class="mt-6 grid gap-4" novalidate="">
+         <div class="grid gap-4 md:grid-cols-2">
+          <div><label data-template-id="complaint-subject-label" class="canva-text mb-1.5 block font-semibold" for="complaint-subject" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Judul</label><input id="complaint-subject" data-template-id="complaint-subject-input" class="canva-input field" maxlength="100" placeholder="Contoh: Permintaan perlengkapan kelas" style="color: rgb(21, 50, 74); font-weight: 400; font-style: normal; font-size: 16px;">
+          </div>
+          <div><label data-template-id="complaint-category-label" class="canva-text mb-1.5 block font-semibold" for="complaint-category" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Kategori</label><select id="complaint-category" class="field"><option data-template-id="complaint-request-option" value="Permintaan" style="font-weight: 400; font-style: normal; font-size: 16px;">Permintaan</option><option data-template-id="complaint-issue-option" value="Pengaduan" style="font-weight: 400; font-style: normal; font-size: 16px;">Pengaduan</option></select>
+          </div>
+          <div><label data-template-id="complaint-name-label" class="canva-text mb-1.5 block font-semibold" for="complaint-name" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Nama Guru (opsional)</label><input id="complaint-name" data-template-id="complaint-name-input" class="canva-input field" maxlength="100" placeholder="Nama pengirim" style="color: rgb(21, 50, 74); font-weight: 400; font-style: normal; font-size: 16px;">
+          </div>
+          <div><label data-template-id="complaint-date-label" class="canva-text mb-1.5 block font-semibold" for="complaint-date" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Tanggal (opsional)</label><input id="complaint-date" type="date" class="field">
+          </div>
+         </div>
+         <div><label data-template-id="complaint-message-label" class="canva-text mb-1.5 block font-semibold" for="complaint-message" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Isi Pesan</label><textarea id="complaint-message" data-template-id="complaint-message-input" class="canva-input field" maxlength="1000" style="color: rgb(21, 50, 74); font-weight: 400; font-style: normal; font-size: 16px;">Jelaskan kebutuhan atau kendala dengan jelas...</textarea>
+         </div>
+         <div id="complaint-error" class="hidden rounded-xl bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700" role="alert"></div><button data-template-id="complaint-submit" type="submit" class="canva-button primary-btn flex min-h-13 w-fit items-center gap-2 rounded-xl px-5 font-bold" style="background: rgb(35, 126, 142); color: rgb(255, 255, 255);"><i data-lucide="send" class="h-4 w-4"></i><span data-template-id="complaint-submit-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Kirim Laporan</span></button>
+        </form>
+        <div class="mt-7 border-t border-slate-200 pt-5">
+         <h3 data-template-id="complaint-history-title" class="canva-text font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 19px;">Laporan Saya</h3>
+         <div id="teacher-complaint-list" class="mt-3 space-y-3"></div>
+         <p id="teacher-complaint-empty" data-template-id="teacher-complaint-empty" class="canva-text mt-3 rounded-xl border border-dashed border-slate-300 px-4 py-5 text-center" style="color: rgb(122, 139, 153); font-weight: 400; font-style: normal; font-size: 13px;">Belum ada permintaan atau pengaduan yang dikirim.</p>
+        </div>
+       </section>
+      </div>
+      <aside data-template-id="history-card" class="canva-card glass-card h-fit rounded-[28px] p-5 sm:p-7" aria-labelledby="history-title" style="background: rgba(255, 255, 255, 0.88);">
+       <p data-template-id="history-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">RINGKASAN</p>
+       <h2 id="history-title" data-template-id="history-title" class="canva-text display-font mt-2 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 27px;">RIWAYAT ABSENSI</h2>
+       <div id="history-loading" class="mt-7 flex items-center gap-3 py-8"><span class="h-5 w-5 animate-spin rounded-full border-2 border-slate-300 border-t-teal-700"></span><span data-template-id="history-loading-text" class="canva-text" style="color: rgb(113, 130, 147); font-weight: 400; font-style: normal; font-size: 14px;">Memuat riwayat…</span>
+       </div>
+       <div id="history-list" class="mt-5"></div>
+       <div id="history-empty" class="mt-7 hidden rounded-2xl border border-dashed border-slate-300 p-8 text-center">
+        <h3 data-template-id="history-empty-title" class="canva-text font-bold" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 19px;">Belum ada riwayat</h3>
+        <p data-template-id="history-empty-description" class="canva-text mt-1" style="color: rgb(122, 139, 153); font-weight: 400; font-style: normal; font-size: 13px;">Absensi yang dicatat akan muncul di sini.</p>
+       </div>
+       <div id="teacher-data-error" class="mt-5 hidden rounded-xl bg-rose-50 px-4 py-3 font-semibold text-rose-700" role="alert"></div>
+      </aside>
+     </div>
+    </section>
+    <section id="admin-dashboard" class="hidden screen-enter mx-auto w-full max-w-7xl" aria-labelledby="admin-title">
+     <header data-template-id="admin-header" class="canva-header glass-card mb-5 rounded-[26px] px-5 py-5 sm:px-7" style="background: rgba(255, 255, 255, 0.84);">
+      <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+       <div class="flex items-center gap-4">
+        <div data-template-id="admin-mark" class="canva-tag flex h-12 w-12 items-center justify-center rounded-2xl" style="background: rgb(255, 240, 216); color: rgb(154, 102, 30);"><i data-lucide="bar-chart-3"></i>
+        </div>
+        <div>
+         <p data-template-id="admin-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(35, 126, 142); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.18rem;">PUSAT ADMINISTRASI SEKOLAH</p>
+         <h1 id="admin-title" data-template-id="admin-title" class="canva-text display-font mt-1 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 32px;">DASHBOARD ADMIN</h1>
+         <p data-template-id="admin-description" class="canva-text mt-1" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Terima dan tinjau laporan per kelas, layanan Guru, enrol, absensi, lampiran, dan hasil karya.</p>
+        </div>
+       </div><button id="admin-logout" data-template-id="admin-logout" type="button" class="canva-button secondary-btn inline-flex min-h-11 items-center gap-2 rounded-xl border px-4 font-bold" style="background: rgb(255, 255, 255); color: rgb(73, 97, 116);"><i data-lucide="log-out" class="h-4 w-4"></i><span data-template-id="admin-logout-text" class="canva-text" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 16px;">Keluar</span></button>
+      </div>
+     </header>
+     <section data-template-id="admin-sheets-card" class="canva-card glass-card mb-5 rounded-[28px] p-5 sm:p-7" style="background: rgba(255, 255, 255, 0.88);">
+      <div>
+       <p data-template-id="admin-sheets-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(35, 126, 142); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.18rem;">INTEGRASI SPREADSHEET</p>
+       <h2 data-template-id="admin-sheets-title" class="canva-text display-font font-bold text-2xl mb-1" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 24px;">Google Sheets sebagai Database</h2>
+       <p data-template-id="admin-sheets-description" class="canva-text text-sm text-slate-600 mb-4" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Spreadsheet ini menjadi sumber data utama aplikasi: setiap login memuat data langsung dari sini, dan setiap input akan langsung tertulis ke sini.</p>
+       <div class="rounded-xl bg-teal-50 border border-teal-100 p-4 mb-4 text-xs">
+        <p class="font-bold text-teal-800 mb-1">ID Spreadsheet Tujuan:</p><code class="block bg-white p-2 rounded border border-teal-200 font-mono select-all text-teal-900 break-all">1m4vDpXy2Z3iu3ZuAKG-FuIPQ-rxE7jALzeQGUnSGiuc</code>
+       </div>
+       <form id="sheets-integration-form" class="grid gap-3" novalidate="">
+        <div><label for="sheets-script-url" class="block font-semibold text-xs text-slate-700 mb-1">URL Web App Google Apps Script:</label> <input id="sheets-script-url" type="url" class="field" placeholder="https://script.google.com/macros/s/.../exec">
+        </div>
+        <div class="flex gap-2"><button type="submit" class="canva-button primary-btn flex min-h-11 items-center gap-2 rounded-xl px-4 font-bold text-white bg-teal-700 hover:bg-teal-800"> <i data-lucide="save" class="h-4 w-4"></i> Simpan &amp; Muat Ulang Data </button> <button id="test-sync" type="button" class="canva-button secondary-btn flex min-h-11 items-center gap-2 rounded-xl border px-4 font-bold"> <i data-lucide="refresh-cw" class="h-4 w-4"></i> Uji Koneksi </button>
+        </div>
+       </form>
+       <div class="mt-4 border-t border-slate-100 pt-4 text-xs text-slate-500">
+        <p class="font-bold mb-1">Panduan Google Apps Script (satu sheet "Records" sebagai database):</p>
+        <ol class="list-decimal pl-4 space-y-1">
+         <li>Buka Google Sheets Anda, lalu buka menu <strong>Ekstensi &gt; Apps Script</strong>.</li>
+         <li>Hapus kode yang ada, lalu salin kode berikut. Kode ini otomatis membuat sheet bernama <strong>Records</strong> yang menyimpan seluruh data (absensi, laporan siswa, pengaduan, karya siswa) dalam satu tabel, dan mendukung baca (GET) maupun tulis (POST):</li>
+        </ol>
+        <pre class="mt-2 block bg-slate-900 text-slate-200 p-3 rounded font-mono select-all overflow-x-auto text-[10px] leading-relaxed">var SPREADSHEET_ID = "1m4vDpXy2Z3iu3ZuAKG-FuIPQ-rxE7jALzeQGUnSGiuc";
+var SHEET_NAME = "Records";
+var DRIVE_FOLDER_NAME = "Portal Kehadiran Guru - Karya Siswa";
+var HEADERS = ["id","record_type","teacher_name","date","check_in","check_out","status","note",
+  "attachment_name","materi","karya_semester1_name","karya_semester1_date","karya_semester1_url",
+  "karya_semester2_name","karya_semester2_date","karya_semester2_url","siswa_tka","siswa_tkb",
+  "siswa_kelas1","siswa_kelas2","siswa_kelas3","siswa_kelas4","siswa_kelas5","siswa_kelas6",
+  "siswa_kelas7","siswa_kelas8","siswa_kelas9","siswa_kelas10","siswa_kelas11","siswa_kelas12",
+  "siswa_school","siswa_date","pengaduan_judul","pengaduan_kategori","pengaduan_pesan",
+  "pengaduan_status","pengaduan_date","updated_at"];
+
+function getSheet() {
+  var ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  var sheet = ss.getSheetByName(SHEET_NAME);
+  if (!sheet) {
+    sheet = ss.insertSheet(SHEET_NAME);
+    sheet.appendRow(HEADERS);
+    // Paksa seluruh kolom data sebagai teks polos, supaya Google Sheets
+    // TIDAK mengubah string tanggal/waktu (mis. "2026-07-19") menjadi
+    // objek Tanggal secara otomatis saat baris baru ditambahkan.
+    // Hanya dijalankan SEKALI saat sheet baru dibuat (bukan di setiap
+    // request), dan dibungkus try/catch supaya kalau gagal (mis. karena
+    // ada sel yang sedang diedit) tidak menggagalkan seluruh permintaan.
+    try {
+      sheet.getRange(1, 1, 2000, HEADERS.length).setNumberFormat("@");
+    } catch (fmtErr) {
+      // Abaikan: format teks hanya penting supaya rapi, bukan wajib untuk fungsi utama.
+    }
+  }
+  // PENTING — perbaikan bug "jumlah siswa tetap 0": kalau sheet "Records"
+  // ini dibuat oleh versi kode yang LEBIH LAMA, baris header-nya mungkin
+  // belum punya semua kolom (mis. kolom siswa_kelas1..12 atau
+  // karya_semesterX_url ditambahkan belakangan). Selama header di baris 1
+  // belum punya kolom tsb, nilai yang dikirim dari formulir untuk kolom itu
+  // TIDAK PERNAH benar-benar tersimpan/terbaca kembali — makanya selalu
+  // tampil 0. Kode di bawah ini OTOMATIS menambahkan kolom yang belum ada
+  // ke akhir baris header setiap request, tanpa perlu hapus/buat ulang sheet.
+  var lastCol = sheet.getLastColumn();
+  var existing = lastCol > 0 ? sheet.getRange(1, 1, 1, lastCol).getValues()[0] : [];
+  var missing = HEADERS.filter(function (h) { return existing.indexOf(h) === -1; });
+  if (missing.length) {
+    sheet.getRange(1, existing.length + 1, 1, missing.length).setValues([missing]);
+  }
+  return sheet;
+}
+
+function getWorkFolder() {
+  var folders = DriveApp.getFoldersByName(DRIVE_FOLDER_NAME);
+  if (folders.hasNext()) return folders.next();
+  return DriveApp.createFolder(DRIVE_FOLDER_NAME);
+}
+
+// Jaga-jaga: kalau ada sel yang sudah kadung berubah jadi objek Tanggal
+// (dari sebelum perbaikan ini), kembalikan ke format teks yang benar
+// supaya pencocokan tanggal di aplikasi (mis. "2026-07-19") tetap cocok.
+function formatValue(header, value) {
+  if (Object.prototype.toString.call(value) === "[object Date]") {
+    if (header === "date") {
+      return Utilities.formatDate(value, Session.getScriptTimeZone(), "yyyy-MM-dd");
+    }
+    return value.toISOString();
+  }
+  return value;
+}
+
+function doGet(e) {
+  try {
+    var sheet = getSheet();
+    var values = sheet.getDataRange().getValues();
+    var headers = values.shift() || HEADERS;
+    var records = values.filter(function(row){ return row[0]; }).map(function(row){
+      var obj = {};
+      headers.forEach(function(h, i){ obj[h] = formatValue(h, row[i]); });
+      obj.__backendId = obj.id;
+      return obj;
+    });
+    return ContentService.createTextOutput(JSON.stringify({ status: "SUCCESS", data: records }))
+      .setMimeType(ContentService.MimeType.JSON);
+  } catch (err) {
+    return ContentService.createTextOutput(JSON.stringify({ status: "ERROR", message: err.message }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+}
+
+function doPost(e) {
+  try {
+    var params = JSON.parse(e.postData.contents);
+    var data = params.data || {};
+
+    if (params.action === "uploadWork") {
+      // Simpan file karya siswa (dikirim sebagai base64) ke Google Drive,
+      // supaya bisa dilihat/diunduh oleh SIAPA SAJA yang punya link —
+      // termasuk Admin di perangkat lain — bukan hanya di sesi browser
+      // Guru yang mengunggah (sebelumnya file asli tidak pernah benar-benar
+      // tersimpan, hanya nama filenya saja yang dicatat).
+      var folder = getWorkFolder();
+      var bytes = Utilities.base64Decode(data.base64);
+      var blob = Utilities.newBlob(bytes, data.mimeType || "application/octet-stream", data.filename || "karya");
+      var file = folder.createFile(blob);
+      file.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
+      return ContentService.createTextOutput(JSON.stringify({ status: "SUCCESS", url: file.getUrl() }))
+        .setMimeType(ContentService.MimeType.JSON);
+    }
+
+    var sheet = getSheet();
+    var headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0];
+
+    if (params.action === "create") {
+      var id = "rec_" + new Date().getTime() + "_" + Math.random().toString(36).slice(2, 8);
+      data.id = id;
+      data.updated_at = new Date().toISOString();
+      var newRow = headers.map(function(h){ return data[h] !== undefined ? data[h] : ""; });
+      sheet.appendRow(newRow);
+      return ContentService.createTextOutput(JSON.stringify({ status: "SUCCESS", id: id }))
+        .setMimeType(ContentService.MimeType.JSON);
+    }
+
+    if (params.action === "update") {
+      var targetId = data.id || data.__backendId;
+      var values = sheet.getDataRange().getValues();
+      var idCol = headers.indexOf("id");
+      for (var r = 1; r &lt; values.length; r++) {
+        if (values[r][idCol] === targetId) {
+          data.updated_at = new Date().toISOString();
+          var rowValues = headers.map(function(h, i){
+            return data[h] !== undefined ? data[h] : formatValue(h, values[r][i]);
+          });
+          sheet.getRange(r + 1, 1, 1, headers.length).setValues([rowValues]);
+          break;
+        }
+      }
+      return ContentService.createTextOutput(JSON.stringify({ status: "SUCCESS" }))
+        .setMimeType(ContentService.MimeType.JSON);
+    }
+
+    if (params.action === "delete") {
+      var targetId = data.id || data.__backendId;
+      var values = sheet.getDataRange().getValues();
+      var idCol = headers.indexOf("id");
+      for (var r = 1; r &lt; values.length; r++) {
+        if (values[r][idCol] === targetId) {
+          sheet.deleteRow(r + 1);
+          break;
+        }
+      }
+      return ContentService.createTextOutput(JSON.stringify({ status: "SUCCESS" }))
+        .setMimeType(ContentService.MimeType.JSON);
+    }
+
+    return ContentService.createTextOutput(JSON.stringify({ status: "ERROR", message: "Aksi tidak dikenali." }))
+      .setMimeType(ContentService.MimeType.JSON);
+  } catch (err) {
+    return ContentService.createTextOutput(JSON.stringify({ status: "ERROR", message: err.message }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+}</pre>
+        <ol class="list-decimal pl-4 space-y-1 mt-2">
+         <li>Klik <strong>Terapkan &gt; Penerapan baru</strong>. Pilih tipe <strong>Aplikasi Web</strong>. Pada <strong>Execute as</strong> pilih akun Anda, dan pada <strong>Who has access</strong> pilih <strong>Anyone / Siapa saja</strong>.</li>
+         <li>Salin URL Web App yang dihasilkan (formatnya <code>.../exec</code>), lalu tempel pada formulir di atas dan klik "Simpan &amp; Muat Ulang Data".</li>
+         <li>Setiap kali kode Apps Script di atas diubah, ulangi Terapkan &gt; Penerapan baru agar perubahan berlaku pada URL yang sama.</li>
+        </ol>
+       </div>
+      </div>
+     </section>
+     <section aria-labelledby="summary-title">
+      <p data-template-id="summary-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">REKAP LAPORAN</p>
+      <h2 id="summary-title" data-template-id="summary-title" class="canva-text display-font font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 27px;">Ringkasan status</h2>
+      <p id="summary-context" class="mt-1 text-sm text-slate-500"></p>
+      <div class="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+       <article data-template-id="summary-present-card" class="canva-card glass-card rounded-2xl p-5" style="background: rgba(243, 250, 248, 0.933);"><span id="summary-present" class="metric-number text-3xl font-bold">0</span>
+        <p data-template-id="summary-present-label" class="canva-text mt-3 font-bold" style="color: rgb(23, 106, 118); font-weight: 700; font-style: normal; font-size: 16px;">Hadir</p>
+       </article>
+       <article data-template-id="summary-permit-card" class="canva-card glass-card rounded-2xl p-5" style="background: rgba(243, 247, 252, 0.933);"><span id="summary-permit" class="metric-number text-3xl font-bold">0</span>
+        <p data-template-id="summary-permit-label" class="canva-text mt-3 font-bold" style="color: rgb(63, 99, 135); font-weight: 700; font-style: normal; font-size: 16px;">Izin</p>
+       </article>
+       <article data-template-id="summary-sick-card" class="canva-card glass-card rounded-2xl p-5" style="background: rgba(252, 244, 247, 0.933);"><span id="summary-sick" class="metric-number text-3xl font-bold">0</span>
+        <p data-template-id="summary-sick-label" class="canva-text mt-3 font-bold" style="color: rgb(154, 83, 99); font-weight: 700; font-style: normal; font-size: 16px;">Sakit</p>
+       </article>
+       <article data-template-id="summary-absent-card" class="canva-card glass-card rounded-2xl p-5" style="background: rgba(255, 246, 242, 0.933);"><span id="summary-absent" class="metric-number text-3xl font-bold">0</span>
+        <p data-template-id="summary-absent-label" class="canva-text mt-3 font-bold" style="color: rgb(161, 63, 51); font-weight: 700; font-style: normal; font-size: 16px;">Alfa</p>
+       </article>
+      </div>
+     </section>
+     <section data-template-id="admin-student-card" class="canva-card glass-card mt-5 rounded-[28px] p-5 sm:p-7" aria-labelledby="admin-student-title" style="background: rgba(255, 255, 255, 0.88);">
+      <div class="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between">
+       <div>
+        <p data-template-id="admin-student-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">DATA PESERTA DIDIK</p>
+        <h2 id="admin-student-title" data-template-id="admin-student-title" class="canva-text display-font mt-1 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 28px;">JUMLAH SISWA PER KELAS</h2>
+        <p data-template-id="admin-student-description" class="canva-text mt-2" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Rekap laporan terbaru untuk TKA, TKB, dan Kelas 1–12. Admin hanya menerima dan melihat data.</p>
+       </div>
+       <div data-template-id="grand-total-card" class="canva-card min-w-52 rounded-2xl p-5" style="background: rgb(21, 63, 91); color: rgb(255, 255, 255);">
+        <p data-template-id="grand-total-label" class="canva-text font-bold" style="color: rgb(223, 241, 239); font-weight: 700; font-style: normal; font-size: 16px;">Total Seluruh Siswa</p>
+        <p id="grand-total" class="metric-number mt-1 text-4xl font-bold">0</p>
+       </div>
+      </div>
+      <div id="class-metrics" class="class-strip mt-6 flex gap-3 overflow-x-auto pb-3"></div>
+      <div class="mt-7 border-t border-slate-200 pt-5">
+       <h3 data-template-id="school-summary-title" class="canva-text font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 19px;">RINGKASAN JUMLAH SISWA PER SEKOLAH</h3>
+       <p data-template-id="school-summary-description" class="canva-text mt-1" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 13px;">Menggunakan laporan terbaru dari setiap Guru dan menampilkan rincian setiap kelas serta total sekolah.</p>
+       <div id="school-summary-list" class="mt-4 space-y-3"></div>
+       <p id="school-summary-empty" data-template-id="school-summary-empty" class="canva-text mt-4 hidden rounded-2xl border border-dashed border-slate-300 p-8 text-center" style="color: rgb(122, 139, 153); font-weight: 400; font-style: normal; font-size: 13px;">Belum ada ringkasan sekolah karena laporan siswa belum tersedia.</p>
+      </div>
+      <div class="mt-7 border-t border-slate-200 pt-5">
+       <h3 data-template-id="admin-student-detail-title" class="canva-text font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 19px;">Detail Laporan Jumlah Siswa</h3>
+       <div id="admin-student-area" class="mt-4 table-scroll overflow-x-auto rounded-2xl border border-slate-200">
+        <div data-template-id="student-table-header" class="canva-table detail-grid px-5 py-3" style="background: rgb(241, 247, 246);">
+         <span data-template-id="student-teacher-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Nama Guru</span><span data-template-id="student-total-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Total Siswa</span><span data-template-id="student-time-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Waktu Laporan</span><span data-template-id="student-actions-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Aksi</span>
+        </div>
+        <div id="admin-student-list"></div>
+       </div>
+       <div id="admin-student-empty" class="mt-4 hidden rounded-2xl border border-dashed border-slate-300 p-8 text-center">
+        <h4 data-template-id="student-empty-title" class="canva-text font-bold" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 19px;">Belum ada laporan masuk</h4>
+        <p data-template-id="student-empty-description" class="canva-text mt-1" style="color: rgb(122, 139, 153); font-weight: 400; font-style: normal; font-size: 13px;">Laporan per kelas dari Guru akan tampil di sini setelah dikirim.</p>
+       </div>
+      </div>
+     </section>
+     <section data-template-id="admin-complaint-card" class="canva-card glass-card mt-5 rounded-[28px] p-5 sm:p-7" aria-labelledby="admin-complaint-title" style="background: rgba(255, 255, 255, 0.88);">
+      <p data-template-id="admin-complaint-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">KOTAK LAYANAN GURU</p>
+      <h2 id="admin-complaint-title" data-template-id="admin-complaint-title" class="canva-text display-font mt-1 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 28px;">PERMINTAAN / PENGADUAN MASUK</h2>
+      <p data-template-id="admin-complaint-description" class="canva-text mt-2" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Tinjau pesan Guru dan perbarui status tindak lanjutnya.</p>
+      <div class="mt-5 flex flex-wrap gap-2"><span data-template-id="complaint-new-badge" class="canva-tag rounded-full px-3 py-2 font-bold" style="background: rgb(238, 241, 244); color: rgb(102, 123, 142);"><span id="complaint-new-count">0</span> Baru</span><span data-template-id="complaint-process-badge" class="canva-tag rounded-full px-3 py-2 font-bold" style="background: rgb(233, 240, 248); color: rgb(63, 99, 135);"><span id="complaint-process-count">0</span> Diproses</span><span data-template-id="complaint-done-badge" class="canva-tag rounded-full px-3 py-2 font-bold" style="background: rgb(227, 243, 243); color: rgb(23, 106, 118);"><span id="complaint-done-count">0</span> Selesai</span>
+      </div>
+      <div id="admin-complaint-area" class="mt-6 table-scroll overflow-x-auto rounded-2xl border border-slate-200">
+       <div data-template-id="complaint-table-header" class="canva-table complaint-grid px-5 py-3" style="background: rgb(241, 247, 246);"><span data-template-id="complaint-teacher-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Nama Guru / Waktu</span><span data-template-id="complaint-message-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Judul &amp; Isi Pesan</span><span data-template-id="complaint-status-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Status</span><span data-template-id="complaint-action-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Tindakan</span>
+       </div>
+       <div id="admin-complaint-list"></div>
+      </div>
+      <p id="admin-complaint-empty" data-template-id="admin-complaint-empty" class="canva-text mt-6 hidden rounded-2xl border border-dashed border-slate-300 p-8 text-center" style="color: rgb(122, 139, 153); font-weight: 400; font-style: normal; font-size: 13px;">Belum ada permintaan atau pengaduan Guru.</p>
+     </section>
+     <section data-template-id="enrol-card" class="canva-card glass-card mt-5 rounded-[28px] p-5 sm:p-7" style="background: rgba(255, 255, 255, 0.88);">
+      <div class="flex flex-col gap-4 lg:flex-row lg:justify-between">
+       <div>
+        <p data-template-id="enrol-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">DATA ENROL GURU</p>
+        <h2 data-template-id="enrol-title" class="canva-text display-font mt-1 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 28px;">KELOLA ENROL GURU</h2>
+        <p data-template-id="enrol-description" class="canva-text mt-2" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Tambah, ubah, nonaktifkan, atau hapus kode akses Guru.</p>
+       </div><span id="enrol-count" data-template-id="enrol-count-badge" class="canva-tag h-fit rounded-full px-4 py-2 font-bold" style="background: rgb(227, 243, 243); color: rgb(23, 106, 118);">0 enrol aktif</span>
+      </div>
+      <form id="enrol-form" class="mt-6 grid gap-4 rounded-2xl bg-slate-50/70 p-4 md:grid-cols-[1fr_1.2fr_1.2fr_auto_auto]" novalidate="">
+       <div><label data-template-id="enrol-code-label" class="canva-text mb-1.5 block font-semibold" for="enrol-code" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Kode Enrol</label><input id="enrol-code" data-template-id="enrol-code-input" class="canva-input field uppercase" placeholder="Contoh: GURU-NINA" style="color: rgb(21, 50, 74); font-weight: 400; font-style: normal; font-size: 16px;">
+       </div>
+       <div><label data-template-id="enrol-name-label" class="canva-text mb-1.5 block font-semibold" for="enrol-name" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Nama Guru</label><input id="enrol-name" data-template-id="enrol-name-input" class="canva-input field" placeholder="Masukkan nama lengkap Guru" style="color: rgb(21, 50, 74); font-weight: 400; font-style: normal; font-size: 16px;">
+       </div>
+       <div><label data-template-id="enrol-school-label" class="canva-text mb-1.5 block font-semibold" for="enrol-school" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Asal Sekolah</label><input id="enrol-school" data-template-id="enrol-school-input" class="canva-input field" placeholder="Contoh: SMA Negeri 1 Jakarta" style="color: rgb(21, 50, 74); font-weight: 400; font-style: normal; font-size: 16px;">
+       </div><label class="flex min-h-[52px] items-center gap-3 self-end rounded-[15px] border bg-white px-4"><input id="enrol-active" type="checkbox" class="h-5 w-5 accent-teal-700" checked=""><span data-template-id="enrol-active-label" class="canva-text font-semibold" style="color: rgb(64, 87, 106); font-weight: 600; font-style: normal; font-size: 16px;">Aktif</span></label> <button data-template-id="enrol-save" type="submit" class="canva-button primary-btn min-h-[52px] self-end rounded-[15px] px-5 font-bold" style="background: rgb(35, 126, 142); color: rgb(255, 255, 255);"><span data-template-id="enrol-add-text" class="canva-text enrol-add" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Tambah Enrol</span><span data-template-id="enrol-edit-text" class="canva-text enrol-edit hidden" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Simpan Perubahan</span></button>
+       <div id="enrol-error" class="hidden rounded-xl bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700 md:col-span-full" role="alert"></div><button id="enrol-cancel-edit" data-template-id="enrol-cancel-edit" type="button" class="canva-button secondary-btn hidden min-h-11 w-fit rounded-xl border px-4 font-bold md:col-span-full" style="background: rgb(255, 255, 255); color: rgb(73, 97, 116);"><span data-template-id="enrol-cancel-edit-text" class="canva-text" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 16px;">Batal Mengubah</span></button>
+      </form>
+      <div class="mt-6 table-scroll overflow-x-auto rounded-2xl border border-slate-200">
+       <div data-template-id="enrol-table-header" class="canva-table enrol-grid px-5 py-3" style="background: rgb(241, 247, 246);"><span data-template-id="enrol-code-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Kode Enrol</span><span data-template-id="enrol-teacher-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Nama Guru / Sekolah</span><span data-template-id="enrol-status-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Status</span><span data-template-id="enrol-actions-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Tindakan</span>
+       </div>
+       <div id="enrol-list"></div>
+      </div>
+     </section>
+     <section data-template-id="admin-enrol-card" class="canva-card glass-card mt-5 rounded-[28px] p-5 sm:p-7" style="background: rgba(255, 255, 255, 0.88);">
+      <div class="flex flex-col gap-4 lg:flex-row lg:justify-between">
+       <div>
+        <p data-template-id="admin-enrol-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">PENGATURAN AKSES</p>
+        <h2 data-template-id="admin-enrol-title" class="canva-text display-font mt-1 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 28px;">KELOLA ENROL ADMIN</h2>
+        <p data-template-id="admin-enrol-description" class="canva-text mt-2" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Tambah, ubah, atau hapus kode akses administrator sekolah.</p>
+       </div><span id="admin-enrol-count" data-template-id="admin-enrol-count-badge" class="canva-tag h-fit rounded-full px-4 py-2 font-bold" style="background: rgb(227, 243, 243); color: rgb(23, 106, 118);">1 admin aktif</span>
+      </div>
+      <form id="admin-enrol-form" class="mt-6 grid gap-4 rounded-2xl bg-slate-50/70 p-4 md:grid-cols-[1.5fr_auto_auto]" novalidate="">
+       <div><label data-template-id="admin-enrol-code-label" class="canva-text mb-1.5 block font-semibold" for="admin-enrol-code" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Kode Enrol Admin Baru / Ubah</label><input id="admin-enrol-code" data-template-id="admin-enrol-code-input" class="canva-input field uppercase" placeholder="Contoh: ADM-SEKOLAH" style="color: rgb(21, 50, 74); font-weight: 400; font-style: normal; font-size: 16px;">
+       </div><button data-template-id="admin-enrol-save" type="submit" class="canva-button primary-btn min-h-[52px] self-end rounded-[15px] px-5 font-bold" style="background: rgb(35, 126, 142); color: rgb(255, 255, 255);"><span data-template-id="admin-enrol-add-text" class="canva-text admin-enrol-add" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Tambah Enrol Admin</span><span data-template-id="admin-enrol-edit-text" class="canva-text admin-enrol-edit hidden" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Simpan Perubahan</span></button> <button id="admin-enrol-cancel" data-template-id="admin-enrol-cancel" type="button" class="canva-button secondary-btn hidden min-h-[52px] self-end rounded-[15px] border px-4 font-bold" style="background: rgb(255, 255, 255); color: rgb(73, 97, 116);"><span data-template-id="admin-enrol-cancel-text" class="canva-text" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 16px;">Batal</span></button>
+       <div id="admin-enrol-error" class="hidden rounded-xl bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700 md:col-span-full" role="alert"></div>
+      </form>
+      <div class="mt-6 table-scroll overflow-x-auto rounded-2xl border border-slate-200">
+       <div data-template-id="admin-enrol-table-header" class="canva-table admin-enrol-grid px-5 py-3" style="background: rgb(241, 247, 246);"><span data-template-id="admin-enrol-code-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Kode Enrol Admin</span><span data-template-id="admin-enrol-actions-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Tindakan</span>
+       </div>
+       <div id="admin-enrol-list"></div>
+      </div>
+     </section>
+     <section data-template-id="attendance-report-card" class="canva-card glass-card mt-5 rounded-[28px] p-5 sm:p-7" style="background: rgba(255, 255, 255, 0.88);">
+      <div class="flex flex-col gap-5 xl:flex-row xl:items-end xl:justify-between">
+       <div>
+        <p data-template-id="attendance-report-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">RIWAYAT KEHADIRAN</p>
+        <h2 data-template-id="attendance-report-title" class="canva-text display-font mt-1 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 28px;">LAPORAN KEHADIRAN</h2>
+        <p data-template-id="attendance-report-description" class="canva-text mt-2" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Pantau status, materi, waktu, dan lampiran setiap laporan.</p>
+       </div>
+       <form id="attendance-filter-form" class="grid gap-3 sm:grid-cols-[1fr_1fr_auto]">
+        <div><label data-template-id="attendance-teacher-filter-label" class="canva-text mb-1 block font-semibold" for="attendance-teacher-filter" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Nama Guru</label><select id="attendance-teacher-filter" class="field"><option data-template-id="attendance-teacher-all" value="" style="font-weight: 400; font-style: normal; font-size: 16px;">Semua Guru</option></select>
+        </div>
+        <div><label data-template-id="attendance-date-filter-label" class="canva-text mb-1 block font-semibold" for="attendance-date-filter" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Tanggal</label><input id="attendance-date-filter" type="date" class="field">
+        </div><button id="attendance-reset" data-template-id="attendance-reset" type="button" class="canva-button secondary-btn min-h-[52px] self-end rounded-xl border px-4 font-bold" style="background: rgb(255, 255, 255); color: rgb(73, 97, 116);"><span data-template-id="attendance-reset-text" class="canva-text" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 16px;">Reset</span></button>
+       </form>
+      </div>
+      <div id="attendance-report-area" class="mt-7 table-scroll overflow-x-auto rounded-2xl border border-slate-200">
+       <div data-template-id="attendance-table-header" class="canva-table attendance-grid px-5 py-3" style="background: rgb(241, 247, 246);"><span data-template-id="attendance-teacher-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Guru</span><span data-template-id="attendance-date-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Tanggal</span><span data-template-id="attendance-time-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Check In / Check Out</span><span data-template-id="attendance-status-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Status</span><span data-template-id="attendance-attachment-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Lampiran</span><span data-template-id="attendance-actions-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Aksi</span>
+       </div>
+       <div id="attendance-report-list"></div>
+      </div>
+      <p id="attendance-empty" data-template-id="attendance-empty" class="canva-text mt-7 hidden rounded-2xl border border-dashed border-slate-300 p-9 text-center" style="color: rgb(122, 139, 153); font-weight: 400; font-style: normal; font-size: 13px;">Laporan kehadiran tidak ditemukan untuk filter ini.</p>
+     </section>
+     <section data-template-id="admin-work-card" class="canva-card glass-card mt-5 rounded-[28px] p-5 sm:p-7" style="background: rgba(255, 255, 255, 0.88);">
+      <div class="flex flex-col gap-5 xl:flex-row xl:items-end xl:justify-between">
+       <div>
+        <p data-template-id="admin-work-eyebrow" class="canva-text eyebrow font-bold" style="color: rgb(113, 130, 147); font-weight: 700; font-style: normal; font-size: 11px; letter-spacing: 0.16rem;">ARSIP HASIL KARYA</p>
+        <h2 data-template-id="admin-work-title" class="canva-text display-font mt-1 font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 28px;">HASIL KARYA SISWA PER SEMESTER</h2>
+        <p data-template-id="admin-work-description" class="canva-text mt-2" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 14px;">Tinjau status upload, nama file, sekolah, semester, dan waktu unggah setiap Guru.</p>
+       </div>
+       <form id="work-filter-form" class="grid gap-3 sm:grid-cols-[1fr_1fr_auto]">
+        <div><label data-template-id="work-teacher-filter-label" class="canva-text mb-1 block font-semibold" for="work-teacher-filter" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Nama Guru</label><select id="work-teacher-filter" class="field"><option data-template-id="work-teacher-all" value="" style="font-weight: 400; font-style: normal; font-size: 16px;">Semua Guru</option></select>
+        </div>
+        <div><label data-template-id="work-semester-filter-label" class="canva-text mb-1 block font-semibold" for="work-semester-filter" style="color: rgb(64, 87, 106); font-weight: 700; font-style: normal; font-size: 13px;">Semester</label><select id="work-semester-filter" class="field"><option data-template-id="work-semester-all" value="" style="font-weight: 400; font-style: normal; font-size: 16px;">Semua semester</option><option data-template-id="work-semester1-option" value="1" style="font-weight: 400; font-style: normal; font-size: 16px;">Semester 1</option><option data-template-id="work-semester2-option" value="2" style="font-weight: 400; font-style: normal; font-size: 16px;">Semester 2</option></select>
+        </div><button id="work-reset" data-template-id="work-reset" type="button" class="canva-button secondary-btn min-h-[52px] self-end rounded-xl border px-4 font-bold" style="background: rgb(255, 255, 255); color: rgb(73, 97, 116);"><span data-template-id="work-reset-text" class="canva-text" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 16px;">Reset</span></button>
+       </form>
+      </div>
+      <div id="admin-work-area" class="mt-7 table-scroll overflow-x-auto rounded-2xl border border-slate-200">
+       <div data-template-id="work-table-header" class="canva-table work-grid px-5 py-3" style="background: rgb(241, 247, 246);"><span data-template-id="work-teacher-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Nama Guru</span><span data-template-id="work-semester-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Semester</span><span data-template-id="work-file-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Nama File / Status</span><span data-template-id="work-time-heading" class="canva-text font-bold" style="color: rgb(73, 97, 116); font-weight: 700; font-style: normal; font-size: 13px;">Waktu Upload / Aksi</span>
+       </div>
+       <div id="admin-work-list"></div>
+      </div>
+      <p id="admin-work-empty" data-template-id="admin-work-empty" class="canva-text mt-7 hidden rounded-2xl border border-dashed border-slate-300 p-9 text-center" style="color: rgb(122, 139, 153); font-weight: 400; font-style: normal; font-size: 13px;">Data karya belum ditemukan untuk filter ini.</p>
+      <p data-template-id="admin-work-note" class="canva-text mt-4 rounded-xl bg-amber-50 px-4 py-3" style="color: rgb(122, 83, 16); font-weight: 400; font-style: normal; font-size: 12px;">Nama dan waktu upload tersimpan di Canva Sheet. File asli hanya tersedia selama sesi browser aktif.</p>
+      <div id="admin-data-error" class="mt-5 hidden rounded-xl bg-amber-50 px-4 py-3 font-semibold text-amber-800" role="alert"></div>
+     </section>
+    </section>
+    <footer class="mt-12 pb-6 text-center text-xs tracking-wider opacity-80">
+     <p data-template-id="app-credit" class="canva-text font-semibold" style="color: rgb(102, 123, 142); font-weight: 400; font-style: normal; font-size: 16px;">Pengembang: Hermawan | DIGINUSA 2026</p>
+    </footer>
+   </main>
+   <div id="toast" class="toast fixed bottom-5 left-1/2 z-50 w-[calc(100%-2rem)] max-w-md rounded-2xl px-5 py-4 text-center font-semibold text-white shadow-2xl" role="status" aria-live="polite"></div>
+   <div id="admin-edit-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/55 p-4">
+    <div class="canva-card w-full max-w-lg rounded-[26px] bg-white p-6 shadow-2xl" style="max-height:85vh;overflow-y:auto;">
+     <div class="flex items-center justify-between gap-3">
+      <h3 id="admin-edit-title" class="canva-text display-font font-bold" style="color: rgb(21, 50, 74); font-weight: 700; font-style: normal; font-size: 22px;">Edit Data</h3>
+      <button id="admin-edit-close" type="button" class="canva-button secondary-btn inline-flex h-10 w-10 items-center justify-center rounded-full border" style="background: rgb(255, 255, 255); color: rgb(73, 97, 116);"><i data-lucide="x" class="h-4 w-4"></i></button>
+     </div>
+     <form id="admin-edit-form" class="mt-5 grid gap-4"></form>
+    </div>
+   </div>
+   <template id="history-template">
+    <article data-template-id="history-row" class="canva-card border-t border-slate-200 py-4">
+     <div class="flex justify-between gap-3">
+      <div>
+       <p class="history-date font-bold"></p>
+       <p class="history-times mt-1 text-sm text-slate-500"></p>
+      </div><span data-template-id="history-status" class="canva-tag history-status h-fit rounded-full px-3 py-1 text-sm font-bold"></span>
+     </div>
+     <p class="history-note mt-2 text-sm text-slate-600"></p>
+    </article>
+   </template>
+   <template id="teacher-student-template">
+    <article data-template-id="teacher-student-row" class="canva-card rounded-xl border border-slate-200 p-4">
+     <div class="flex flex-wrap items-start justify-between gap-2">
+      <div>
+       <p class="teacher-student-school font-bold text-teal-800"></p>
+       <p class="teacher-student-time mt-1 text-xs text-slate-500"></p>
+      </div>
+      <div class="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-600">
+       Total: <span class="teacher-student-total text-teal-700">0</span>
+      </div>
+     </div>
+     <div class="student-values mt-3 grid grid-cols-2 gap-2 text-xs font-semibold text-slate-600 sm:grid-cols-4"></div>
+    </article>
+   </template>
+   <template id="teacher-complaint-template">
+    <article data-template-id="teacher-complaint-row" class="canva-card rounded-xl border border-slate-200 p-4">
+     <div class="flex flex-wrap items-start justify-between gap-2">
+      <div>
+       <p class="teacher-complaint-title font-bold"></p>
+       <p class="teacher-complaint-meta mt-1 text-xs text-slate-500"></p>
+      </div><span data-template-id="teacher-complaint-status" class="canva-tag teacher-complaint-status rounded-full px-3 py-1 text-xs font-bold"></span>
+     </div>
+     <p class="teacher-complaint-message mt-3 text-sm leading-relaxed text-slate-600"></p>
+    </article>
+   </template>
+   <template id="class-metric-template">
+    <article data-template-id="class-metric-card" class="canva-card min-w-[138px] rounded-2xl p-4">
+     <p class="class-metric-label font-bold"></p>
+     <p class="class-metric-value metric-number mt-2 text-3xl font-bold">0</p>
+    </article>
+   </template>
+   <template id="school-summary-template">
+    <article data-template-id="school-summary-row" class="canva-card rounded-2xl border border-slate-200 bg-white p-4">
+     <div class="flex flex-wrap items-start justify-between gap-3">
+      <div>
+       <p class="school-summary-name font-bold"></p>
+       <p class="school-summary-meta mt-1 text-xs text-slate-500"></p>
+      </div>
+      <div class="rounded-full bg-teal-50 px-3 py-1 text-sm font-bold text-teal-800">
+       Total: <span class="school-summary-total">0</span>
+      </div>
+     </div>
+     <div class="school-values mt-4 grid grid-cols-2 gap-2 text-xs font-semibold text-slate-600 sm:grid-cols-4 lg:grid-cols-7"></div>
+    </article>
+   </template>
+   <template id="admin-student-template">
+    <article data-template-id="admin-student-row" class="canva-card tbl-row detail-grid border-t border-slate-200 px-5 py-4">
+     <p class="admin-student-teacher font-bold"></p>
+     <p class="admin-student-total text-sm font-bold text-teal-800"></p>
+     <p class="admin-student-time text-xs text-slate-500"></p>
+     <div class="row-actions wide-span"><button type="button" class="canva-button edit-action-btn student-edit inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold"><i data-lucide="pencil-line" class="h-4 w-4"></i>Edit</button><button type="button" class="canva-button delete-action-btn student-delete inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold"><i data-lucide="trash-2" class="h-4 w-4"></i>Hapus</button>
+      <div class="student-confirm row-actions hidden gap-2"><button type="button" class="canva-button confirm-btn student-confirm-delete rounded-lg px-3 py-2 text-xs font-bold">Ya, Hapus</button><button type="button" class="canva-button secondary-btn student-cancel-delete rounded-lg border px-3 py-2 text-xs font-bold">Batal</button>
+      </div>
+     </div>
+    </article>
+   </template>
+   <template id="admin-complaint-template">
+    <article data-template-id="admin-complaint-row" class="canva-card tbl-row complaint-grid border-t border-slate-200 px-5 py-5">
+     <div>
+      <p class="admin-complaint-teacher font-bold"></p>
+      <p class="admin-complaint-time mt-1 text-xs text-slate-500"></p><span class="admin-complaint-category mt-2 inline-flex rounded-full px-2 py-1 text-xs font-bold"></span>
+     </div>
+     <div class="wide-span">
+      <p class="admin-complaint-title font-bold"></p>
+      <p class="admin-complaint-message mt-2 whitespace-pre-wrap text-sm leading-relaxed text-slate-600"></p>
+     </div>
+     <div class="status-cell"><span data-template-id="admin-complaint-status" class="canva-tag admin-complaint-status rounded-full px-3 py-1 text-xs font-bold"></span>
+     </div>
+     <div class="wide-span flex flex-wrap gap-2"><button data-status="Baru" data-template-id="status-new-button" type="button" class="canva-button status-btn rounded-lg border px-3 py-2 text-xs font-bold"><span data-template-id="status-new-text" class="canva-text">Baru</span></button><button data-status="Diproses" data-template-id="status-process-button" type="button" class="canva-button status-btn status-btn-yellow rounded-lg border px-3 py-2 text-xs font-bold"><span data-template-id="status-process-text" class="canva-text">Diproses</span></button><button data-status="Selesai" data-template-id="status-done-button" type="button" class="canva-button status-btn status-btn-red rounded-lg border px-3 py-2 text-xs font-bold"><span data-template-id="status-done-text" class="canva-text">Selesai</span></button>
+     </div>
+    </article>
+   </template>
+   <template id="attendance-row-template">
+    <article data-template-id="attendance-row" class="canva-card tbl-row attendance-grid border-t border-slate-200 px-5 py-4">
+     <div>
+      <p class="attendance-teacher font-bold"></p>
+      <p class="attendance-school mt-1 text-xs text-slate-500"></p>
+      <p class="attendance-materi mt-1 text-xs font-semibold text-teal-800"></p>
+     </div>
+     <p class="attendance-date text-sm"></p>
+     <p class="attendance-times wide-span text-sm"></p>
+     <div class="status-cell"><span data-template-id="attendance-row-status" class="canva-tag attendance-row-status rounded-full px-3 py-1 text-sm font-bold"></span>
+     </div>
+     <p class="attendance-attachment text-sm"></p>
+     <div class="row-actions wide-span"><button type="button" class="canva-button edit-action-btn attendance-edit inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold"><i data-lucide="pencil-line" class="h-4 w-4"></i>Edit</button><button type="button" class="canva-button delete-action-btn attendance-delete inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold"><i data-lucide="trash-2" class="h-4 w-4"></i>Hapus</button>
+      <div class="attendance-confirm row-actions hidden gap-2"><button type="button" class="canva-button confirm-btn attendance-confirm-delete rounded-lg px-3 py-2 text-xs font-bold">Ya, Hapus</button><button type="button" class="canva-button secondary-btn attendance-cancel-delete rounded-lg border px-3 py-2 text-xs font-bold">Batal</button>
+      </div>
+     </div>
+    </article>
+   </template>
+   <template id="work-row-template">
+    <article data-template-id="work-row" class="canva-card tbl-row work-grid border-t border-slate-200 px-5 py-4">
+     <p class="work-teacher font-bold"></p>
+     <span data-template-id="work-row-semester" class="canva-tag work-row-semester h-fit w-fit rounded-full px-3 py-1 text-xs font-bold"></span>
+     <div class="wide-span">
+      <p class="work-file font-semibold"></p><span class="work-status mt-1 inline-flex rounded-full px-2 py-1 text-xs font-bold"></span>
+     </div>
+     <div class="wide-span">
+      <p class="work-time text-sm text-slate-600"></p>
+      <div class="row-actions mt-2"><button data-template-id="work-row-download" type="button" class="canva-button work-row-download secondary-btn hidden min-h-9 rounded-lg border px-3 text-xs font-bold"><span data-template-id="work-row-download-text" class="canva-text"></span></button><button type="button" class="canva-button edit-action-btn work-edit inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold"><i data-lucide="pencil-line" class="h-4 w-4"></i>Edit</button><button type="button" class="canva-button delete-action-btn work-delete inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold"><i data-lucide="trash-2" class="h-4 w-4"></i>Hapus</button>
+       <div class="work-confirm row-actions hidden gap-2"><button type="button" class="canva-button confirm-btn work-confirm-delete rounded-lg px-3 py-2 text-xs font-bold">Ya, Hapus</button><button type="button" class="canva-button secondary-btn work-cancel-delete rounded-lg border px-3 py-2 text-xs font-bold">Batal</button>
+       </div>
+      </div>
+     </div>
+    </article>
+   </template>
+   <template id="enrol-row-template">
+    <article data-template-id="enrol-row" class="canva-card enrol-grid border-t border-slate-200 px-5 py-4">
+     <p class="enrol-row-code font-bold"></p>
+     <div class="enrol-name">
+      <p class="enrol-row-teacher font-semibold"></p>
+      <p class="enrol-row-school text-xs text-slate-500"></p>
+     </div><span data-template-id="enrol-row-status" class="canva-tag enrol-row-status rounded-full px-3 py-1 text-xs font-bold"></span>
+     <div class="enrol-actions flex flex-wrap gap-2"><button data-template-id="enrol-row-edit" type="button" class="canva-button enrol-row-edit edit-action-btn inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-bold"><i data-lucide="pencil-line" class="h-4 w-4"></i><span data-template-id="enrol-row-edit-text" class="canva-text">Edit</span></button><button data-template-id="enrol-row-delete" type="button" class="canva-button enrol-row-delete delete-action-btn inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-bold"><i data-lucide="trash-2" class="h-4 w-4"></i><span data-template-id="enrol-row-delete-text" class="canva-text">Hapus</span></button>
+      <div class="enrol-confirm hidden gap-2"><button data-template-id="enrol-confirm-delete" type="button" class="canva-button enrol-confirm-delete confirm-btn rounded-lg px-3 py-2 text-sm font-bold"><span data-template-id="enrol-confirm-delete-text" class="canva-text">Ya, Hapus</span></button><button data-template-id="enrol-cancel-delete" type="button" class="canva-button enrol-cancel-delete secondary-btn rounded-lg border px-3 py-2 text-sm font-bold"><span data-template-id="enrol-cancel-delete-text" class="canva-text">Batal</span></button>
+      </div>
+     </div>
+    </article>
+   </template>
+   <template id="admin-enrol-row-template">
+    <article data-template-id="admin-enrol-row" class="canva-card admin-enrol-grid border-t border-slate-200 px-5 py-4">
+     <p class="admin-enrol-row-code font-bold"></p>
+     <div class="flex flex-wrap gap-2"><button data-template-id="admin-enrol-row-edit" type="button" class="canva-button admin-enrol-row-edit edit-action-btn inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-bold"><i data-lucide="pencil-line" class="h-4 w-4"></i><span data-template-id="admin-enrol-row-edit-text" class="canva-text">Edit</span></button><button data-template-id="admin-enrol-row-delete" type="button" class="canva-button admin-enrol-row-delete delete-action-btn inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-bold"><i data-lucide="trash-2" class="h-4 w-4"></i><span data-template-id="admin-enrol-row-delete-text" class="canva-text">Hapus</span></button>
+      <div class="admin-enrol-confirm hidden gap-2"><button data-template-id="admin-enrol-confirm-delete" type="button" class="canva-button admin-enrol-confirm-delete confirm-btn rounded-lg px-3 py-2 text-sm font-bold"><span data-template-id="admin-enrol-confirm-delete-text" class="canva-text">Ya, Hapus</span></button><button data-template-id="admin-enrol-cancel-delete" type="button" class="canva-button admin-enrol-cancel-delete secondary-btn rounded-lg border px-3 py-2 text-sm font-bold"><span data-template-id="admin-enrol-cancel-delete-text" class="canva-text">Batal</span></button>
+      </div>
+     </div>
+    </article>
+   </template>
+  </div>
+  <script src="script.js"></script>
+ 
+</body></html>
